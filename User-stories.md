@@ -13,3 +13,5 @@
 - les prix / promos
 - d'autres critères comme les couleurs, etc..
 
+* Le but ultime est de permettre au user d'acheter sur notre app. Ce qui en fera l'app de réference d'achat "impulsif"
+
