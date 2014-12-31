@@ -6,6 +6,12 @@ Blurry background behind alert dialog : http://www.stealthcopter.com/blog/2010/0
 Material design theme and toolbar : http://antonioleiva.com/mvp-android/ | http://xipdev.wordpress.com/2014/10/10/how-to-create-a-material-style-action-bar-on-kitkat-and-older-android-versions/
 
 Material resources:
-https://github.com/amasciul/Drinks | https://github.com/chrisbanes/philm | http://materialdesignicons.com/ | http://www.materialpalette.com/
+http://materialdesignicons.com/ | http://www.materialpalette.com/
+http://gmariotti.blogspot.fr/
+
+Apps:
+http://evilrabb.it/
+https://github.com/chrisbanes/philm
+https://github.com/amasciul/Drinks
 
 Design ideas: https://dribbble.com/AlexBender/projects/82144-Web-UI
