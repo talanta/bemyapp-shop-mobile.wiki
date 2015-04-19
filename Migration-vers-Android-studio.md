@@ -1,6 +1,6 @@
-[Stack](#Stack)
-[Archi](#Archi)
-[Distribution](#Distribution)
+[Stack](#stack)  
+[Archi](#archi--mvp)  
+[Distribution](#distribution--analytics)
 
 ###Stack
 - Dagger
