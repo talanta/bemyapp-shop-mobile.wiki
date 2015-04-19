@@ -40,4 +40,9 @@
 	- Model
 		- SearchRequest
 	- ShopApi
-	- Settings
+	- Settings  
+
+###Distribution & analytics
+
+- Beta
+- Crashlytics
