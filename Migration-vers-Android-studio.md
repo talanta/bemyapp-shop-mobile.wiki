@@ -1,5 +1,5 @@
 [Stack](#stack)  
-[Archi](#archi--mvp)  
+[Archi](#archi-mvp)  
 [Distribution](#distribution--analytics)
 
 ###Stack
